@@ -2,3 +2,4 @@ Planning
 
 - Gather Dataset 
 - Clear Data
+-Analyse Data
